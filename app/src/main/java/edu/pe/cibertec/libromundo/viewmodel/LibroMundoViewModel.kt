@@ -140,7 +140,7 @@ class LibroMundoViewModel : ViewModel() {
         val totalPrecio = _libros.value.sumOf { it.precio * it.cantidad }
         val mensaje = "Libros: $totalLibros - Precio total: S/. %.2f".format(totalPrecio)
 
-        // Mostrar mensaje en Snackbar
+
         mostrarSnackbar(mensaje, Color.Black)
     }
 

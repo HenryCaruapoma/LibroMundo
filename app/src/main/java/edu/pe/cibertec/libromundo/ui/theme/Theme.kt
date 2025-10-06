@@ -9,7 +9,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
-// Define colores claros
+//  colores claros
 private val LightColors = lightColorScheme(
     primary = Color(0xFF6200EE),
     onPrimary = Color.White,
@@ -22,7 +22,7 @@ private val LightColors = lightColorScheme(
     onSurface = Color.Black,
 )
 
-// Define colores oscuros
+// colores oscuros
 private val DarkColors = darkColorScheme(
     primary = Color(0xFFBB86FC),
     onPrimary = Color.Black,
@@ -44,8 +44,8 @@ fun LibroMundoTheme(
 
     MaterialTheme(
         colorScheme = colors,
-        typography = Typography(), // Usa tipografías por defecto
-        shapes = Shapes(), // Usa formas por defecto
+        typography = Typography(),
+        shapes = Shapes(),
         content = content
     )
 }
